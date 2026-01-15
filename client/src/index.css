@@ -80,7 +80,7 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow: hidden;
 }
 
 a {
@@ -109,20 +109,21 @@ img {
 /* ─── Scrollbar ──────────────────────────────────────────────────────────────── */
 ::-webkit-scrollbar {
   width: 6px;
-  height: 6px;
+  height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-full);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-bg-active);
+  background: rgba(255, 255, 255, 0.15);
   border-radius: var(--radius-full);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-text-muted);
+  background: rgba(255, 255, 255, 0.3);
 }
 
 /* ─── Layout ─────────────────────────────────────────────────────────────────── */
@@ -150,7 +151,8 @@ img {
   margin-left: var(--sidebar-width);
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
+  height: 100vh;
+  overflow: hidden;
 }
 
 .app-header {
@@ -460,8 +462,9 @@ textarea.form-input {
 .board-view {
   display: flex;
   flex-direction: column;
-  height: calc(100vh - var(--header-height));
+  flex: 1;
   overflow: hidden;
+  min-height: 0;
 }
 
 .board-header {
@@ -494,11 +497,37 @@ textarea.form-input {
 .lists-container {
   display: flex;
   gap: 1rem;
-  padding: 1rem 1.5rem;
-  overflow-x: auto;
+  padding: 1rem 1.5rem 1rem;
+  overflow-x: scroll;
+  overflow-y: hidden;
   flex: 1;
   align-items: flex-start;
+  -webkit-overflow-scrolling: touch;
+  /* NOTE: NO scroll-behavior:smooth here — it breaks JS wheel scrolling */
+  min-width: 0;
+  min-height: 0;
+  /* Thin visible scrollbar so users know it scrolls */
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
 }
+
+.lists-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.lists-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.lists-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-full);
+}
+
+.lists-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
 
 /* ─── List Column ────────────────────────────────────────────────────────────── */
 .list-column {
@@ -872,9 +901,6 @@ textarea.form-input {
   padding: 0 1.5rem 1.5rem;
 }
 
-.modal-main {}
-
-.modal-sidebar {}
 
 .modal-section {
   margin-bottom: 1.5rem;
