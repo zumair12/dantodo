@@ -1,6 +1,46 @@
-# Dantodo — Task & Project Management
+<div align="center">
 
-A full-stack **MERN** Kanban board application inspired by Trello. Built with a premium dark UI, smooth drag-and-drop, and a real-time card management experience.
+# 🎯 Dantodo
+
+### Premium Task & Project Management — MERN Kanban Board
+
+[![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
+[![MongoDB](https://img.shields.io/badge/MongoDB-8-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://mongodb.com)
+[![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
+[![License](https://img.shields.io/badge/License-MIT-6366f1?style=for-the-badge)](./LICENSE)
+
+*A full-stack Kanban board inspired by Trello — built with a premium dark UI, smooth drag-and-drop, JWT auth, and real-time card management.*
+
+</div>
+
+---
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-login.png" alt="Login Page" width="100%" />
+      <br/><sub><b>🔐 Login Page</b> — Dark glassmorphism auth card</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-home.png" alt="Dashboard / Home" width="100%" />
+      <br/><sub><b>🏠 Dashboard</b> — Board grid with sidebar navigation</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-board.png" alt="Kanban Board" width="100%" />
+      <br/><sub><b>📋 Kanban Board</b> — Drag & drop lists and cards</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-card-modal.png" alt="Card Detail Modal" width="100%" />
+      <br/><sub><b>🗂 Card Modal</b> — Checklist, priority, due date, cover colors</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
